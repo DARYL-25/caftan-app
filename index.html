@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Caftan Location</title>
+<meta name="theme-color" content="#7a1f3d">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Caftans">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="banners"></div>
+<main id="view"></main>
+<nav id="tabbar">
+  <button data-tab="clients" onclick="A.go('clients')"><i>👗</i><span>Clientes</span></button>
+  <button data-tab="calendrier" onclick="A.go('calendrier')"><i>📅</i><span>Calendrier</span></button>
+  <button data-tab="essayages" onclick="A.go('essayages')"><i>✨</i><span>Essayages</span></button>
+  <button data-tab="emails" onclick="A.go('emails')"><i>✉️</i><span>Emails</span><b id="email-badge" class="badge hidden"></b></button>
+  <button data-tab="reglages" onclick="A.go('reglages')"><i>⚙️</i><span>Réglages</span></button>
+</nav>
+<div id="modal-root" class="hidden"></div>
+<div id="viewer" class="hidden" onclick="A.closeViewer()"><img id="viewer-img" alt=""></div>
+<script src="js/db.js"></script>
+<script src="js/helpers.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
